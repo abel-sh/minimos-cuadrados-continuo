@@ -1,0 +1,11 @@
+# Archivos generados por el programa
+*.png
+
+# Temporales y de prueba
+*.txt
+
+# Restos de Python
+__pycache__/
+
+# Entorno Virtual
+venv/

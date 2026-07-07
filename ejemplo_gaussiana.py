@@ -85,10 +85,6 @@ def imprimir_probabilidades(phi_star):
     print("  P(-2≤X≤2) ≈ 95.45% → regla del 95% en detección de anomalías")
     print("  P(-3≤X≤3) ≈ 99.73% → regla del 99.7% en control de calidad")
     print()
-    print("  NOTA (análisis honesto): un polinomio de grado 4 ajusta bien la")
-    print("  campana en el centro pero se degrada en las colas, donde la")
-    print("  gaussiana tiende a 0 y el polinomio tiende a ±∞.")
-    print()
 
 
 def main():

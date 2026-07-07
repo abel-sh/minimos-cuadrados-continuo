@@ -3,9 +3,6 @@ reporte.py — IMPRESIÓN genérica de resultados.
 
 Imprime los resultados que son UNIVERSALES (valen para CUALQUIER función):
 matriz A, condición κ(A), vector B, coeficientes, φ*(x) y error E.
-
-Este archivo NO sabe nada de ningún problema concreto: no menciona
-probabilidades, colas ni la gaussiana.
 """
 
 SEPARADOR = "=" * 60
